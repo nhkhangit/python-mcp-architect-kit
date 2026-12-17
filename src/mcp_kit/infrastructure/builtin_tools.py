@@ -57,7 +57,7 @@ def register_builtin_tools(registry: ToolRegistry) -> ToolRegistry:
     registry.register(
         ToolDefinition(
             name="estimate_vps_ram",
-            description="Estimate RAM footprint for a polyglot Rust Axum + Python FastAPI VPS stack.",
+            description="Estimate RAM footprint for a polyglot Rust + Python FastAPI stack.",
             input_schema={
                 "type": "object",
                 "properties": {
