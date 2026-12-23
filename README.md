@@ -1,7 +1,7 @@
 # Python MCP Architect Kit (Modular DDD)
 
 [![Python MCP CI](https://github.com/nhkhangit/python-mcp-architect-kit/actions/workflows/python-ci.yml/badge.svg)](https://github.com/nhkhangit/python-mcp-architect-kit/actions/workflows/python-ci.yml)
-[![InsightManager Case Study](https://img.shields.io/badge/Case%20Study-insight.geometal.store-7c3aed?style=flat-square)](https://insight.geometal.store)
+[![InsightManager Case Study](https://img.shields.io/badge/Case%20Study-insight.geometal.store-7c3aed?style=flat-square)](https://insight.geometal.store/insight/)
 
 A clean, transport-agnostic **Model Context Protocol (MCP)** starter kit in Python following **4-Layer Modular DDD** (`domain -> application -> infrastructure -> interfaces`) — distilled by **Khang Nguyen** (*Solution Architect, Geometal*).
 
@@ -16,6 +16,8 @@ flowchart LR
     App --> Domain["domain/tool_contract.py\n(ToolDefinition · ToolResult)"]
     Infra["infrastructure/builtin_tools.py\n(3 Architect MCP Tools)"] --> Domain
 ```
+
+The same dispatcher can serve more than one transport. Trace where each adapter attaches the caller’s identity in the [InsightManager HTTP and SSE architecture diagram (Vietnamese)](https://arch.geometal.store/blueprints/insight-ai-agent-mcp-server-architecture).
 
 ## Included Architect MCP Tools
 
